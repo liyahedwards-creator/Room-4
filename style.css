@@ -1,0 +1,276 @@
+/* build your layout */
+body {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  background-image: url("images/scoopRoom-ezgif.com-speed.gif"); /* The image used */
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat; /* Do not repeat the image */
+  background-size: 100% 100%; /
+}
+.col {
+  display: block;
+  height: 100%;
+  width: 50%;
+}
+.box2 {
+  height: 48%;
+  width: 100%;
+}
+.boxx {
+  height: 52%;
+  width: 100%;
+}
+.box {
+  height: 50%;
+  width: 100%;
+}
+.blankSpace{
+  height: 100%;
+  width: 38.5%;
+}
+.rightSpace{
+  height: 100%;
+  width: 61.5%;
+  display: block;
+}
+
+.buttRow{
+  height: 23%;
+  width: 100%;
+  display: flex;
+}
+
+
+.buttRow2{
+  height: 23%;
+  width: 80%;
+  display: flex;
+}
+.spaceTen{
+  height: 100%;
+  width: 5%;
+}
+.spacefn{
+  height: 100%;
+  width: 3%;
+}
+.midButt{
+  height: 100%;
+  width: 80%;
+  display: block;
+}
+.midButtSpace{
+  height: 30%;
+  width: 100%;
+}
+.buttBoost{
+  height: 40%;
+  width: 100%;
+  background-color: #a9a9a9;
+}
+
+.modBox{
+  height: 100%;
+  width: calc(100%/3.4);
+}
+/* control your content */
+.center-righ {
+  justify-content: right;
+  align-items: flex-end;
+  display: flex;
+}
+.ceter-top {
+  justify-content: center;
+  align-items: flex-start;
+  display: flex;
+}
+.center-bottom {
+  justify-content: center;
+  align-items: flex-end;
+  display: flex;
+}
+
+.center-butt {
+  justify-content: flex-start;
+  align-items: center;
+  display: flex;
+}
+
+.center-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+img {
+  max-height: 75%;
+  max-width: 99%;
+  cursor: url("/images/PPointer.png"), auto;
+  transition: transform 0.1s;
+}
+
+img:active {
+  transform: scale(0.95);
+}
+
+img:hover {
+  transform: scale(0.95);
+}
+.modBox img {
+  width: 118px;
+  height: 121px;
+  object-fit: fill;
+}
+.press-effect:active {
+  transform: scale(0.95);
+}
+.translucent {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.bar {
+  height: 100%;
+  width: 55%;
+}
+
+/* colors filters to enhance intuitive UX */
+
+.modal {
+  display: none;
+  position: fixed;
+  bottom:10;
+  top: 0;
+  left: 5;
+  z-index: 10;
+  width: 90%;
+  height: 100%;
+  background-image: url("images/Handy.png");
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat; /* Do not repeat the image */
+  background-size: 100% 100%; /
+  opacity: 0.95;
+}
+
+.modal2 {
+  position: fixed;
+  top: 20%;
+  left: 25%;
+  width: 50%;
+  height: 74%;
+  background-color: black;
+  opacity: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.modal3 {
+  display: none;
+  position: fixed;
+  bottom:10;
+  top: 0;
+  left: 5;
+  z-index: 10;
+  width: 90%;
+  height: 100%;
+  background-image: url("images/emptyHandUnit.png");
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat; /* Do not repeat the image */
+  background-size: 100% 100%; /
+  opacity: 0.95;
+}
+
+.close {
+  color: #2b9e61;
+  position: fixed;
+  top: 21%;
+  left: 30%;
+  font-size: 65px;
+  font-weight: bold;
+}
+.close2 {
+  color: #2b9e61;
+  position: fixed;
+  top: 20%;
+  right: 72%;
+  font-size: 50px;
+  font-weight: bold;
+}
+.close3 {
+  color: #2b9e61;
+  position: fixed;
+  top: 20%;
+  right: 72%;
+  font-size: 50px;
+  font-weight: bold;
+}
+
+
+.close:hover,
+.close:focus {
+  color: #bbfbd9;
+  text-decoration: none;
+  cursor: pointer;
+}
+.close2:hover,
+.close2:focus {
+  color: #bbfbd9;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.close3:hover,
+.close3:focus {
+  color: #bbfbd9;
+  text-decoration: none;
+  cursor: pointer;
+}
+.modal2 p {
+  color: #919e2b;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.right {
+  filter: drop-shadow(0 0 8px white)
+          brightness(1.4);
+}
+.wrong {
+  filter: brightness(70%);
+  transform: scale(0.95);
+}
+
+.light-grey {
+  background-color: #a9a9a9;
+}
+.dark {
+  background-color: #0015ff;
+}
+.black {
+  background-color: black;
+}
+.red {
+  background-color: #ff0000;
+}
+.green {
+  background-color: #4dff00;
+}
+.yellow {
+  background-color: #ffe600;
+}
+
+#enn{
+  cursor: default;
+}
+#enn:hover, 
+#enn:active 
+{ transform: none;
+  pointer-events: ; }
+
+  .no-click {
+    pointer-events: none;
+    user-select: none;
+  }
