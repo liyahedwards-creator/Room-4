@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Scooping Room</title>
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="images/ennardfacee.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="col">
+      <div class="box2 center-bottom">
+        <img src="images/Ennard.png" id="enn" />
+      </div>
+
+      <div class="boxx center-bottom">
+        <img src="images/HandUnit1.webp" 
+        class="button-effect"
+        onclick="openModal()" id="hunit" />
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="box center-righ">
+        <img
+          src="images/arrow.png"
+          onclick="home()"
+          id="continueButton"
+          style="display: none"
+        />
+      </div>
+      <div class="box"></div>
+    </div>
+
+    <div class="modal2" id="myModal2">
+      <span class="close2" onclick="hideModal2()">&times;</span>
+
+      <p><b>QUICK!!</b></p>
+
+      <p>
+        <b
+          >Shut off the scooper by finding the correct color code on the
+          Hand-Unit</b
+        >
+      </p>
+
+      <p><b>and unlocking the deactivate button.</b></p>
+
+      <p>
+        <b
+          >Careful! The scooper requires a lot of energy, so the ventilation
+          will go off.</b
+        >
+      </p>
+
+      <p><b>*Cough* *Cough*</b></p>
+    </div>
+
+    <div class="modal center-content" id="myModal">
+      <span class="close" onclick="hideModal()">&times;</span>
+
+      <div class="blankSpace"></div>
+
+      <div class="rightSpace">
+        <div class="buttRow"></div>
+
+        <div class="buttRow center-bottom"></div>
+
+        <div class="buttRow">
+          <div class="modBox">
+            <img src="images/3.png" onclick="buttClicked(this)" id="pink" />
+          </div>
+
+          <div class="modBox">
+            <img src="images/4.png" onclick="buttClicked(this)" id="yellow" />
+          </div>
+
+          <div class="modBox">
+            <img src="images/2.png" onclick="buttClicked(this)" id="blue" />
+          </div>
+        </div>
+
+        <div class="buttRow">
+          <div class="modBox">
+            <img src="images/5.png" onclick="buttClicked(this)" id="green" />
+          </div>
+
+          <div class="modBox">
+            <img src="images/1.png" onclick="buttClicked(this)" id="purple" />
+          </div>
+
+          <div class="modBox">
+            <img src="images/6.png" onclick="buttClicked(this)" id="red" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal3 center-content" id="myModal3">
+      <span class="close3" onclick="hideModal3()">&times;</span>
+
+      <div class="blankSpace"></div>
+
+      <div class="rightSpace">
+        <div class="buttRow"></div>
+
+        <div class="buttRow">
+          <div class="spacefn black"></div>
+          <img
+            src="images/Deactivate.png"
+            id="buttDe"
+            onmousedown="startBoost()"
+            onmouseup="stopBoost()"
+            onmouseleave="stopBoost()"
+          />
+        </div>
+
+        <div class="buttRow2">
+          <div class="spaceTen black"></div>
+          <div class="midButt center-top">
+            <div class="midButtSpace black"></div>
+            <div class="buttBoost">
+              <div class="bar" id="mybar"></div>
+            </div>
+            <div class="midButtSpace black"></div>
+          </div>
+          <div class="spaceTen black"></div>
+        </div>
+
+        <div class="buttRow"></div>
+      </div>
+    </div>
+
+    <audio src="sounds/right_answer.mp3" type="audio/mp3" id="rightt"></audio>
+    <audio src="sounds/wrong_answer.mp3" type="audio/mp3" id="wrongg"></audio>
+    <audio src="sounds/powerdown.mp3" type="audio/mp3" id="scooOut"></audio>
+
+    <script src="script.js"></script>
+    <script src="preload.js"></script>
+  </body>
+</html>
