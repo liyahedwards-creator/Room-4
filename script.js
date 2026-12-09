@@ -287,11 +287,24 @@ backgroundfan.addEventListener("ended", function () {
       gameOverSound.play();
 
       gameOverSound.addEventListener("ended", function () {
-        if (alarmSound) {
-          alarmSound.pause();
-          alarmSound.currentTime = 0;
-        }
-      });
+  if (alarmSound) {
+    alarmSound.pause();
+    alarmSound.currentTime = 0;
+  }
+
+  document.body.innerHTML = "";
+
+  var finalGameOver = document.createElement("img");
+  finalGameOver.src = "images/SLGameOver.gif";
+  finalGameOver.style.width = "100vw";
+  finalGameOver.style.height = "100vh";
+  finalGameOver.style.maxWidth = "none";
+  finalGameOver.style.maxHeight = "none";
+  finalGameOver.style.objectFit = "fill";
+  finalGameOver.className = "no-click";
+
+  document.body.appendChild(finalGameOver);
+});
     }, 1050);
   }, 40000);
 });
