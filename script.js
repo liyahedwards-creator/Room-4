@@ -24,7 +24,7 @@ var boostTimer;
 var opacity = 0;
 
 function home() {
-  window.location.href = "https://cjc2wd.csb.app/";
+  window.location.href = "https://liyahedwards-creator.github.io/Good-End/";
 }
 
 var opacity = 0;
