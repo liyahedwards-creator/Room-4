@@ -17,13 +17,13 @@
   <body>
     <div class="col">
       <div class="box2 center-bottom">
-        <img src="images/Ennard.png" id="enn" />
+        <img src="images/Ennard.png" id="enn" draggable = "false" />
       </div>
 
       <div class="boxx center-bottom">
         <img src="images/HandUnit1.webp" 
         class="button-effect"
-        onclick="openModal()" id="hunit" />
+        onclick="openModal()" id="hunit" draggable = "false" />
       </div>
     </div>
 
@@ -33,7 +33,7 @@
           src="images/arrow.png"
           onclick="home()"
           id="continueButton"
-          style="display: none"
+          style="display: none" draggable = "false"
         />
       </div>
       <div class="box"></div>
@@ -75,29 +75,29 @@
 
         <div class="buttRow">
           <div class="modBox">
-            <img src="images/3.png" onclick="buttClicked(this)" id="pink" />
+            <img src="images/3.png" onclick="buttClicked(this)" id="pink" draggable = "false" />
           </div>
 
           <div class="modBox">
-            <img src="images/4.png" onclick="buttClicked(this)" id="yellow" />
+            <img src="images/4.png" onclick="buttClicked(this)" id="yellow" draggable = "false" />
           </div>
 
           <div class="modBox">
-            <img src="images/2.png" onclick="buttClicked(this)" id="blue" />
+            <img src="images/2.png" onclick="buttClicked(this)" id="blue" draggable = "false" />
           </div>
         </div>
 
         <div class="buttRow">
           <div class="modBox">
-            <img src="images/5.png" onclick="buttClicked(this)" id="green" />
+            <img src="images/5.png" onclick="buttClicked(this)" id="green" draggable = "false" />
           </div>
 
           <div class="modBox">
-            <img src="images/1.png" onclick="buttClicked(this)" id="purple" />
+            <img src="images/1.png" onclick="buttClicked(this)" id="purple" draggable = "false" />
           </div>
 
           <div class="modBox">
-            <img src="images/6.png" onclick="buttClicked(this)" id="red" />
+            <img src="images/6.png" onclick="buttClicked(this)" id="red" draggable = "false" />
           </div>
         </div>
       </div>
@@ -118,7 +118,7 @@
             id="buttDe"
             onmousedown="startBoost()"
             onmouseup="stopBoost()"
-            onmouseleave="stopBoost()"
+            onmouseleave="stopBoost()" draggable = "false"
           />
         </div>
 
