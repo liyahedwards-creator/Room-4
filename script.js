@@ -23,6 +23,10 @@ var myTimer = document.getElementById("time");
 var boostTimer;
 var opacity = 0;
 
+function showHint() {
+  document.getElementById("hintText").style.display = "block";
+}
+
 function home() {
   window.location.href = "https://liyahedwards-creator.github.io/Good-End/";
 }
