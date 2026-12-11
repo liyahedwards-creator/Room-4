@@ -9,6 +9,21 @@ body {
   background-repeat: no-repeat; /* Do not repeat the image */
   background-size: 100% 100%; /
 }
+#hintButton {
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+  padding: 8px 20px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#hintText {
+  color: white;
+  font-size: 18px;
+}
+
+
 .col {
   display: block;
   height: 100%;
