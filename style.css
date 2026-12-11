@@ -205,6 +205,7 @@ img:hover {
   left: 30%;
   font-size: 65px;
   font-weight: bold;
+  border: 2px #00ff00;
 }
 .close2 {
   color: #00ff00;
