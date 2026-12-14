@@ -266,7 +266,8 @@ function stopBoost() {
 drain();
 
 backgroundfan.addEventListener("ended", function () {
-  document.body.style.filter = "brightness(40%)";
+  document.getElementById("darkOverlay").style.opacity = "0.6";
+});
 
   gameOverTimer = setTimeout(function () {
     if (gameWon) {
