@@ -196,6 +196,7 @@ img:hover {
   justify-content: center;
   align-items: center;
   text-align: center;
+  z-index: 20;
 }
 .modal3 {
   display: none;
