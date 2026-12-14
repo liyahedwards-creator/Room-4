@@ -290,3 +290,6 @@ img:hover {
     pointer-events: none;
     user-select: none;
   }
+.noClick{
+  transform: none;
+  pointer-events: none;}
