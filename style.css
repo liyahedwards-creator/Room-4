@@ -9,6 +9,21 @@ body {
   background-repeat: no-repeat; /* Do not repeat the image */
   background-size: 100% 100%; /
 }
+
+#darkOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 5;
+  transition: opacity 1s;
+}
+
+
 #hintButton {
   background-color: black;
   color: #00ff00;
