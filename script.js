@@ -312,4 +312,5 @@ backgroundfan.addEventListener("ended", function () {
 });
     }, 1050);
   }, 40000);
+});
 startEnnardFade();
