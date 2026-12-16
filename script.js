@@ -59,6 +59,50 @@ function hideModal2() {
   backgroundfan.play();
   thirdSound.play();
   document.getElementById("myModal2").style.display = "none";
+
+  gameOverTimer = setTimeout(function () {
+    if (gameWon) {
+      return;
+    }
+    document.body.innerHTML = "";
+
+    var gameOver = document.createElement("img");
+    gameOver.src = "images/scooped1.gif";
+    gameOver.style.width = "100vw";
+    gameOver.style.height = "100vh";
+    gameOver.style.maxWidth = "none";
+    gameOver.style.maxHeight = "none";
+    gameOver.style.objectFit = "fill";
+    gameOver.className = "no-click";
+
+    document.body.appendChild(gameOver);
+    // Play the game-over sound after a short delay
+    setTimeout(function () {
+      var gameOverSound = new Audio("sounds/fnaf_scooper_sound.mp3");
+
+      gameOverSound.play();
+
+      gameOverSound.addEventListener("ended", function () {
+  if (alarmSound) {
+    alarmSound.pause();
+    alarmSound.currentTime = 0;
+  }
+
+  document.body.innerHTML = "";
+
+  var finalGameOver = document.createElement("img");
+  finalGameOver.src = "images/SLGameOver.gif";
+  finalGameOver.style.width = "100vw";
+  finalGameOver.style.height = "100vh";
+  finalGameOver.style.maxWidth = "none";
+  finalGameOver.style.maxHeight = "none";
+  finalGameOver.style.objectFit = "fill";
+  finalGameOver.className = "no-click";
+
+  document.body.appendChild(finalGameOver);
+});
+    }, 1050);
+  }, 40000);
 }
 
 function openModal() {
@@ -268,48 +312,4 @@ drain();
 backgroundfan.addEventListener("ended", function () {
   document.getElementById("darkOverlay").style.opacity = "0.6";
 });
-
-  gameOverTimer = setTimeout(function () {
-    if (gameWon) {
-      return;
-    }
-    document.body.innerHTML = "";
-
-    var gameOver = document.createElement("img");
-    gameOver.src = "images/scooped1.gif";
-    gameOver.style.width = "100vw";
-    gameOver.style.height = "100vh";
-    gameOver.style.maxWidth = "none";
-    gameOver.style.maxHeight = "none";
-    gameOver.style.objectFit = "fill";
-    gameOver.className = "no-click";
-
-    document.body.appendChild(gameOver);
-    // Play the game-over sound after a short delay
-    setTimeout(function () {
-      var gameOverSound = new Audio("sounds/fnaf_scooper_sound.mp3");
-
-      gameOverSound.play();
-
-      gameOverSound.addEventListener("ended", function () {
-  if (alarmSound) {
-    alarmSound.pause();
-    alarmSound.currentTime = 0;
-  }
-
-  document.body.innerHTML = "";
-
-  var finalGameOver = document.createElement("img");
-  finalGameOver.src = "images/SLGameOver.gif";
-  finalGameOver.style.width = "100vw";
-  finalGameOver.style.height = "100vh";
-  finalGameOver.style.maxWidth = "none";
-  finalGameOver.style.maxHeight = "none";
-  finalGameOver.style.objectFit = "fill";
-  finalGameOver.className = "no-click";
-
-  document.body.appendChild(finalGameOver);
-});
-    }, 1050);
-  }, 50000);
 startEnnardFade();
