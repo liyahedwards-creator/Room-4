@@ -223,8 +223,6 @@ function winGame() {
   gameWon = true;
   stopBoost();
 
-  clearTimeout(gameOverTimer);
-
   document.getElementById("myModal3").style.display = "none";
 
   if (alarmSound) {
