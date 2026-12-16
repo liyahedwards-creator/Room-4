@@ -311,5 +311,5 @@ backgroundfan.addEventListener("ended", function () {
   document.body.appendChild(finalGameOver);
 });
     }, 1050);
-  }, 40000);
+  }, 40500);
 startEnnardFade();
