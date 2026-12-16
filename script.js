@@ -53,17 +53,22 @@ function hideModal() {
   document.getElementById("hunit").style.display = "block";
 }
 
+
 function hideModal2() {
   alarmSound.volume = 0.2;
   alarmSound.play();
   backgroundfan.play();
-  thirdSound.play();
+
   document.getElementById("myModal2").style.display = "none";
 
-  gameOverTimer = setTimeout(function () {
+  thirdSound.currentTime = 0;
+  thirdSound.play();
+
+  thirdSound.onended = function () {
     if (gameWon) {
       return;
     }
+
     document.body.innerHTML = "";
 
     var gameOver = document.createElement("img");
@@ -76,34 +81,35 @@ function hideModal2() {
     gameOver.className = "no-click";
 
     document.body.appendChild(gameOver);
-    // Play the game-over sound after a short delay
+
     setTimeout(function () {
       var gameOverSound = new Audio("sounds/fnaf_scooper_sound.mp3");
 
       gameOverSound.play();
 
       gameOverSound.addEventListener("ended", function () {
-  if (alarmSound) {
-    alarmSound.pause();
-    alarmSound.currentTime = 0;
-  }
+        if (alarmSound) {
+          alarmSound.pause();
+          alarmSound.currentTime = 0;
+        }
 
-  document.body.innerHTML = "";
+        document.body.innerHTML = "";
 
-  var finalGameOver = document.createElement("img");
-  finalGameOver.src = "images/SLGameOver.gif";
-  finalGameOver.style.width = "100vw";
-  finalGameOver.style.height = "100vh";
-  finalGameOver.style.maxWidth = "none";
-  finalGameOver.style.maxHeight = "none";
-  finalGameOver.style.objectFit = "fill";
-  finalGameOver.className = "no-click";
+        var finalGameOver = document.createElement("img");
+        finalGameOver.src = "images/SLGameOver.gif";
+        finalGameOver.style.width = "100vw";
+        finalGameOver.style.height = "100vh";
+        finalGameOver.style.maxWidth = "none";
+        finalGameOver.style.maxHeight = "none";
+        finalGameOver.style.objectFit = "fill";
+        finalGameOver.className = "no-click";
 
-  document.body.appendChild(finalGameOver);
-});
+        document.body.appendChild(finalGameOver);
+      });
     }, 1050);
-  }, 40000);
+  };
 }
+
 
 function openModal() {
   document.getElementById("myModal").style.display = "flex";
@@ -208,7 +214,6 @@ function checkMatch() {
 }
 
 var gameWon = false;
-var gameOverTimer;
 
 function winGame() {
   if (gameWon) {
